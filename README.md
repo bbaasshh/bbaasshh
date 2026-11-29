@@ -1,16 +1,14 @@
-## Hi there 👋
+### Bashar Eissa Alshihali
+Network Engineering & Cybersecurity Student | Blue Team, SOC & LLM Security
 
-<!--
-**bbaasshh/bbaasshh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+Building a practical foundation in network engineering, defensive security, and LLM/AI security—focused on threat detection, traffic analysis, and system hardening.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Core Areas & Tools
+* **Blue Team & Monitoring:** Wazuh, Microsoft Sysmon, Suricata, Wireshark
+* **LLM & AI Security:** OWASP Top 10 for LLM, MITRE ATLAS, Guardrails & Agent Security
+* **Networking & Systems:** Cisco Packet Tracer (VLANs, OSPF, DHCP, ACLs), Linux, Windows, Kali Linux, VMware Workstation
+
+#### Contact
+* Email: [bsharalshhaly52@gmail.com]
