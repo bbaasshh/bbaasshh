@@ -11,4 +11,4 @@ Building a practical foundation in network engineering, defensive security, and 
 * **Networking & Systems:** Cisco Packet Tracer (VLANs, OSPF, DHCP, ACLs), Linux, Windows, Kali Linux, VMware Workstation
 
 #### Contact
-* Email: [bsharalshhaly52@gmail.com]
+* Email:bsharalshhaly52@gmail.com
